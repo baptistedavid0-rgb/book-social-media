@@ -727,7 +727,7 @@ h2.sec-title em,.contact-title em{color:inherit;}
 .tl-badge::before{content:"· ";}
 
 /* ---------- Temps 2 : cas, comparaison, index, SEO/GEO, rôle (déc. 2026) ---------- */
-.case-body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);
+.case-body{display:grid;grid-template-columns:minmax(200px,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);
   margin-top:clamp(32px,4vw,56px);align-items:start;}
 .case-fig{margin:0;}
 .case-fig img{width:100%;height:auto;display:block;border:1px solid var(--line);}
@@ -808,3 +808,11 @@ h2.sec-title em,.contact-title em{color:inherit;}
   .geo-list li > *:not(h3){grid-column:1;}
   .geo-list h3{grid-row:auto;}
 }
+
+/* cas compact + note de comparaison (déc. 2026) */
+.case-body{align-items:center;max-width:980px;}
+.case-text p{margin:0 0 14px;color:var(--ink-2);line-height:1.6;max-width:56ch;}
+.case-text .case-lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink);}
+.case-nums dd{font-size:clamp(34px,4vw,52px);}
+.compare-note{margin:clamp(18px,2.4vw,26px) 0 0;max-width:68ch;color:var(--ink-2);line-height:1.6;}
+@media (max-width:820px){ .case-body{grid-template-columns:110px minmax(0,1fr);align-items:start;gap:16px;} .case-fig{max-width:none;} .case-nums{gap:20px;} .case-nums dd{font-size:28px;} }
