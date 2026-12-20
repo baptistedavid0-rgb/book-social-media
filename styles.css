@@ -1138,3 +1138,45 @@ body{font-size:17px;}
 .faq-a .faq-src{margin-top:12px;font-size:15px;color:var(--muted);}
 .faq-a .faq-src a{color:var(--ink-2);}
 @media (max-width:860px){ .faq-a{grid-template-columns:1fr;} }
+
+/* ---------- Hero immersif WebGL, recommandations, photo contact (déc. 2026) ---------- */
+.flow-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.2s ease;}
+.hero-flow.flow-on .flow-canvas{opacity:1;}
+.hero-flow.flow-on .spectrum-field picture{visibility:hidden;}
+.hero-flow .spectrum-field::after{background:linear-gradient(90deg,rgba(11,10,28,.6) 0%,rgba(11,10,28,.3) 38%,rgba(11,10,28,0) 62%);}
+.hero-flow .v3-inner{grid-template-columns:1fr;align-items:center;}
+.hero-flow .v3-copy{padding-bottom:clamp(56px,7vw,110px);}
+.hero-flow .v3-title{font-size:clamp(44px,6vw,100px);max-width:13ch;}
+.hero-flow .v3-copy{text-shadow:0 1px 24px rgba(11,10,28,.55);}
+.hero-flow .v3-context{max-width:52ch;}
+@media (max-width:900px){
+  .hero-flow .spectrum-field::after{background:linear-gradient(180deg,rgba(11,10,28,.45) 0%,rgba(11,10,28,.35) 60%,rgba(11,10,28,0) 100%);}
+  .hero-flow .v3-copy{padding-bottom:48px;}
+}
+@media (max-width:520px){ .hero-flow .v3-title{font-size:clamp(38px,10.5vw,52px);} }
+
+/* recommandations */
+.reco-lead{margin:clamp(36px,4vw,56px) 0 0;padding:clamp(32px,4vw,56px);background:var(--night);color:#fff;border-radius:4px;}
+.reco-lead blockquote{margin:0;}
+.reco-lead blockquote p{margin:0;font-family:var(--font-display);font-weight:600;letter-spacing:-0.03em;line-height:1.08;
+  font-size:clamp(30px,4.2vw,64px);max-width:20ch;}
+.reco-lead .reco-more{margin:clamp(20px,2vw,28px) 0 0;font-size:clamp(17px,1.4vw,20px);color:#ffc999;max-width:46ch;}
+.reco-lead figcaption{margin-top:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;gap:4px;}
+.reco-lead figcaption b{font-weight:600;}
+.reco-lead figcaption span{color:rgba(255,255,255,.78);font-size:15px;}
+.reco-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(16px,2vw,28px);}
+.reco-card{margin:0;padding:clamp(24px,2.4vw,32px);border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;background:var(--paper,transparent);}
+.reco-card blockquote{margin:0;}
+.reco-card blockquote p{margin:0;color:var(--ink);line-height:1.65;}
+.reco-card figcaption{display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line);padding-top:16px;}
+.reco-card figcaption b{font-weight:600;color:var(--ink);}
+.reco-card figcaption span{font-size:15px;color:var(--muted);}
+.reco-link{margin:clamp(20px,2vw,28px) 0 0;}
+.reco-link a{color:var(--ink);font-weight:500;}
+@media (max-width:900px){ .reco-grid{grid-template-columns:1fr;} }
+
+/* contact : photo en bas à droite du bloc Disponible / Missions / Zones */
+.contact-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);align-items:end;gap:20px;}
+.contact-photo{margin:0;width:clamp(150px,14vw,210px);}
+.contact-photo img{display:block;width:100%;height:auto;}
+@media (max-width:520px){ .contact-photo{width:140px;} }
