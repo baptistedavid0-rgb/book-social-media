@@ -520,7 +520,8 @@ html.js-reveal .tools-head.in .tools-title{opacity:1;transform:none;}
   padding:10px 0;width:100%;resize:vertical;transition:border-color .25s;line-height:1.5;}
 .field textarea{min-height:120px;}
 .field input::placeholder,.field textarea::placeholder{color:color-mix(in srgb,var(--muted) 75%, transparent);}
-.field input:focus,.field textarea:focus{outline:none;border-bottom-color:var(--accent);}
+.field input:focus,.field textarea:focus{border-bottom-color:var(--accent);}
+.field input:focus:not(:focus-visible),.field textarea:focus:not(:focus-visible){outline:none;}
 .cf-submit{align-self:flex-start;display:inline-flex;align-items:center;gap:11px;
   margin-top:4px;padding:15px 26px;background:var(--ink);color:var(--invert);
   border:0;cursor:pointer;font-family:var(--font-mono);font-size:13px;letter-spacing:0.03em;
@@ -685,3 +686,13 @@ html.js-reveal .tools-head.in .tools-title{opacity:1;transform:none;}
   .vg-row{flex-direction:column;height:auto;}
   .vfig{flex:none;aspect-ratio:16/10;}
 }
+
+/* ---------- accessibilité & lisibilité (audit déc. 2026) ---------- */
+img{height:auto;}
+.skip-link{position:absolute;left:16px;top:-60px;z-index:100;padding:10px 16px;
+  background:var(--ink);color:var(--invert);font-family:var(--font-mono);font-size:13px;text-decoration:none;}
+.skip-link:focus{top:12px;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+section[id],#contenu{scroll-margin-top:84px;}
+h1,h2,h3{text-wrap:balance;}
+p{text-wrap:pretty;}
