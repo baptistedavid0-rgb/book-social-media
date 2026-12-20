@@ -816,3 +816,35 @@ h2.sec-title em,.contact-title em{color:inherit;}
 .case-nums dd{font-size:clamp(34px,4vw,52px);}
 .compare-note{margin:clamp(18px,2.4vw,26px) 0 0;max-width:68ch;color:var(--ink-2);line-height:1.6;}
 @media (max-width:820px){ .case-body{grid-template-columns:110px minmax(0,1fr);align-items:start;gap:16px;} .case-fig{max-width:none;} .case-nums{gap:20px;} .case-nums dd{font-size:28px;} }
+
+/* ---------- Alignements UI : une seule grille à deux colonnes (déc. 2026) ---------- */
+:root{--cols:minmax(0,1.45fr) minmax(0,1fr);--colgap:clamp(28px,5vw,80px);}
+.sec-head-row,.contact-grid,.geo-list li,.role-list div,.case-body{
+  grid-template-columns:var(--cols);column-gap:var(--colgap);}
+/* en-têtes : le chapô s'aligne sur le haut du titre */
+.sec-head-row{align-items:start;}
+.sec-head--split .sec-sub{padding-bottom:0;padding-top:clamp(4px,0.7vw,12px);max-width:44ch;}
+h2.sec-title{max-width:18ch;}
+/* 02 Un cas : texte sur l'axe gauche, visuel sur l'axe du chapô */
+.case-body{max-width:none;align-items:start;}
+.case-text{grid-column:1;grid-row:1;}
+.case-fig{grid-column:2;grid-row:1;max-width:340px;}
+.case-text p{max-width:52ch;}
+.case-nums{max-width:52ch;}
+/* listes SEO/GEO et Rôle : le texte s'aligne sur l'axe du chapô */
+.geo-list li{row-gap:0;}
+.role-list div{row-gap:6px;}
+.role-list dd,.geo-list p{max-width:56ch;}
+@media (max-width:780px){
+  .sec-head-row,.contact-grid,.geo-list li,.role-list div,.case-body{grid-template-columns:1fr;}
+  .case-text,.case-fig{grid-column:1;grid-row:auto;}
+  .case-fig{max-width:260px;}
+  .sec-head--split .sec-sub{padding-top:0;}
+  h2.sec-title{max-width:none;}
+}
+.hero-grid{grid-template-columns:var(--cols);column-gap:var(--colgap);}
+.contact-top{grid-template-columns:var(--cols);column-gap:var(--colgap);align-items:start;}
+.timeline{max-width:none;}
+.tl-desc{max-width:64ch;}
+sup{line-height:0;font-size:.7em;}
+@media (max-width:780px){ .hero-grid,.contact-top{grid-template-columns:1fr;} }
