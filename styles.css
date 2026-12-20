@@ -15,7 +15,7 @@
 
 :root,
 [data-theme="light"]{
-  --paper:#f4f1ea;
+  --paper:#f6f6f4;
   --paper-2:#ebe6da;
   --paper-3:#e3ddcd;
   --ink:#1c1b16;
@@ -696,3 +696,32 @@ img{height:auto;}
 section[id],#contenu{scroll-margin-top:84px;}
 h1,h2,h3{text-wrap:balance;}
 p{text-wrap:pretty;}
+
+/* ---------- Temps 1 : retrait des tics de mise en page (déc. 2026) ---------- */
+.mobilenav-meta,
+.sec-num,
+.eyebrow,
+.hero-ticker,
+.stat-label,
+.pchip,
+.metric .ml,
+.pedito-k,
+.tl-period,
+.tl-badge,
+.field label,
+.contact-link .k,
+.contact-aside,
+.tools-kicker,
+.tool-cat,
+.apr-stat span,
+.vc-ev{text-transform:none;letter-spacing:0.01em;}
+.eyebrow{font-family:var(--font-body);font-size:clamp(15px,1.2vw,17px);font-weight:500;}
+h2.sec-title em,.contact-title em{color:inherit;}
+/* tags et badges : du texte, plus des pastilles */
+.apr-tags,.feed-tags,.tl-skills{gap:0;}
+.apr-tags li,.feed-tags li,.tl-skills li{border:0;background:none;padding:0;border-radius:0;
+  font-family:var(--font-body);font-size:13.5px;color:var(--muted);}
+.apr-tags li+li::before,.feed-tags li+li::before,.tl-skills li+li::before{content:"·";margin:0 .55em;color:var(--muted);}
+.tl-badge,.pchip{border:0;background:none;padding:0;border-radius:0;font-family:var(--font-body);
+  font-size:13px;font-weight:400;color:var(--muted);}
+.tl-badge::before{content:"· ";}
