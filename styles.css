@@ -901,3 +901,39 @@ sup{line-height:0;font-size:.7em;}
 }
 
 @media (max-width:1100px){ .topmeta{display:none;} }
+
+/* ---------- Haut de page « affiche » : nom géant + frise de publications (déc. 2026) ---------- */
+.hero-poster{padding:clamp(28px,4vw,56px) 0 clamp(28px,4vw,48px);}
+.poster-name{margin:0;font-family:var(--font-display);font-weight:700;letter-spacing:-0.055em;
+  line-height:.86;white-space:nowrap;overflow:visible;}
+.poster-name span{display:inline-block;font-size:clamp(56px,13vw,220px);}
+.poster-row{display:grid;grid-template-columns:var(--cols);column-gap:var(--colgap);align-items:start;
+  margin-top:clamp(22px,2.6vw,36px);}
+.poster-statement{margin:0;max-width:44ch;font-size:clamp(17px,1.45vw,21px);line-height:1.5;color:var(--ink-2);}
+.poster-meta{display:flex;flex-direction:column;gap:14px;}
+.poster-meta .hero-actions{margin:0;}
+.poster-place{margin:0;font-size:14px;color:var(--muted);}
+
+.strip{position:relative;margin-top:clamp(32px,4vw,56px);margin-left:calc(50% - 50vw);width:100vw;overflow:hidden;
+  border-top:1px solid var(--ink);padding-top:clamp(14px,1.6vw,22px);}
+.strip-track{display:flex;width:max-content;animation:strip-drift 70s linear infinite;}
+.strip:hover .strip-track,.strip:focus-within .strip-track{animation-play-state:paused;}
+.strip-run{display:flex;align-items:flex-start;gap:clamp(12px,1.4vw,20px);padding-right:clamp(12px,1.4vw,20px);}
+.strip-item{all:unset;box-sizing:border-box;display:block;flex:0 0 auto;width:clamp(132px,13.5vw,196px);
+  cursor:pointer;margin:0;}
+.strip-item img{display:block;width:100%;height:auto !important;
+  box-shadow:0 0 0 1px var(--line);transition:transform .4s cubic-bezier(.2,.7,.2,1);}
+.strip-item:hover img,.strip-item:focus-visible img{transform:translateY(-6px);}
+.strip-item:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}
+.strip-portrait{cursor:default;width:clamp(150px,16vw,232px);}
+.strip-portrait img{background:var(--paper-2);box-shadow:none;}
+.strip-portrait:hover img{transform:none;}
+@keyframes strip-drift{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+@media (prefers-reduced-motion: reduce){
+  .strip{overflow-x:auto;}
+  .strip-track{animation:none;}
+  .strip-run[aria-hidden="true"]{display:none;}
+}
+@media (max-width:780px){
+  .poster-row{grid-template-columns:1fr;row-gap:20px;}
+}
