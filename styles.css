@@ -1077,3 +1077,64 @@ body{font-size:17px;}
 @media (max-width:520px){
   .steps{grid-template-columns:1fr;}
 }
+
+/* ---------- Haut de gamme : hero portrait, typographie unifiée, FAQ (déc. 2026) ---------- */
+:root{--font-mono:var(--font-body);}
+.topnav a{letter-spacing:0;font-weight:500;}
+.contact-link .k,.contact-aside,.field label{letter-spacing:0;}
+
+.hero-v3{flex-direction:column;min-height:min(100svh,940px);}
+.hero-v3 .spectrum-field img{transform-origin:70% 60%;}
+.hero-v3 .spectrum-field picture{transform:scaleX(-1);}
+.hero-v3 .spectrum-field::after{background:linear-gradient(90deg,rgba(11,10,28,.92) 0%,rgba(11,10,28,.78) 38%,rgba(11,10,28,.1) 70%,rgba(11,10,28,0) 100%);}
+.v3-inner{flex:1;width:100%;max-width:var(--maxw);margin:0 auto;padding:clamp(40px,6vw,88px) var(--pad) 0;
+  display:grid;grid-template-columns:var(--cols);column-gap:var(--colgap);align-items:end;}
+.v3-copy{align-self:center;padding-bottom:clamp(40px,6vw,80px);}
+.v3-kicker{margin:0;font-size:16px;color:rgba(255,255,255,.86);}
+.v3-title{margin:clamp(18px,2vw,26px) 0 0;font-family:var(--font-display);font-weight:700;letter-spacing:-0.035em;
+  line-height:1.0;font-size:clamp(40px,4.9vw,80px);max-width:17ch;text-wrap:balance;}
+.v3-title span{display:block;}
+.v3-title .v3-t2{color:#ffc999;}
+.v3-context{margin:clamp(22px,2.4vw,32px) 0 0;font-size:clamp(17px,1.3vw,19px);line-height:1.6;color:rgba(255,255,255,.88);max-width:46ch;}
+.v3-actions{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin-top:clamp(28px,3vw,40px);}
+.v3-portrait{margin:0;align-self:end;justify-self:center;width:min(100%,440px);}
+.v3-portrait img{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 60px rgba(11,10,28,.45));}
+.v3-proof{position:relative;z-index:1;width:100%;background:rgba(11,10,28,.9);border-top:1px solid rgba(255,255,255,.16);}
+.v3-proof-in{max-width:var(--maxw);margin:0 auto;padding:clamp(20px,2.2vw,28px) var(--pad);
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,36px);}
+.v3-proof-in div{margin:0;}
+.v3-proof-in dt{font-family:var(--font-display);font-weight:600;font-size:clamp(19px,1.6vw,24px);letter-spacing:-0.02em;color:#fff;}
+.v3-proof-in dd{margin:4px 0 0;font-size:15px;color:rgba(255,255,255,.78);}
+@media (max-width:900px){
+  .v3-inner{grid-template-columns:1fr;}
+  .v3-copy{padding-bottom:8px;}
+  .v3-portrait{width:min(78%,360px);justify-self:end;margin-top:-8px;}
+  .v3-proof-in{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .hero-v3 .spectrum-field::after{background:linear-gradient(180deg,rgba(11,10,28,.9) 0%,rgba(11,10,28,.82) 52%,rgba(11,10,28,.25) 78%,rgba(11,10,28,.1) 100%);}
+}
+@media (max-width:520px){
+  .v3-title{font-size:clamp(38px,10.5vw,52px);}
+  .v3-proof-in{gap:18px 16px;}
+}
+
+.offer-list h3::before{content:none;}
+.offer-list h3{font-size:clamp(28px,2.8vw,40px);}
+/* à propos sans second portrait */
+.about-side{padding-top:clamp(8px,1vw,16px);}
+.about-side .about-facts{margin-top:0;}
+
+/* questions fréquentes */
+.faq-list{border-top:1px solid var(--line);}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-item summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;
+  padding:clamp(20px,2.2vw,28px) 0;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary h3{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(20px,1.8vw,26px);letter-spacing:-0.02em;color:var(--ink);}
+.faq-item summary::after{content:"+";font-size:28px;line-height:1;color:var(--accent);transition:transform .3s;}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-item summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}
+.faq-a{display:grid;grid-template-columns:var(--cols);column-gap:var(--colgap);padding:0 0 clamp(22px,2.4vw,30px);}
+.faq-a p{grid-column:1;margin:0;color:var(--ink-2);line-height:1.7;max-width:62ch;}
+.faq-a .faq-src{margin-top:12px;font-size:15px;color:var(--muted);}
+.faq-a .faq-src a{color:var(--ink-2);}
+@media (max-width:860px){ .faq-a{grid-template-columns:1fr;} }
