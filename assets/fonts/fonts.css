@@ -1,0 +1,161 @@
+/* Polices hébergées localement (Fontsource, licence SIL OFL) */
+/* space-grotesk-latin-400-normal */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./space-grotesk-latin-400-normal.woff2) format('woff2');
+}
+/* space-grotesk-latin-ext-400-normal */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./space-grotesk-latin-ext-400-normal.woff2) format('woff2');
+}
+/* space-grotesk-latin-500-normal */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(./space-grotesk-latin-500-normal.woff2) format('woff2');
+}
+/* space-grotesk-latin-ext-500-normal */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(./space-grotesk-latin-ext-500-normal.woff2) format('woff2');
+}
+/* space-grotesk-latin-600-normal */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(./space-grotesk-latin-600-normal.woff2) format('woff2');
+}
+/* space-grotesk-latin-ext-600-normal */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(./space-grotesk-latin-ext-600-normal.woff2) format('woff2');
+}
+/* space-grotesk-latin-700-normal */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./space-grotesk-latin-700-normal.woff2) format('woff2');
+}
+/* space-grotesk-latin-ext-700-normal */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./space-grotesk-latin-ext-700-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-400-normal */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./hanken-grotesk-latin-400-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-ext-400-normal */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./hanken-grotesk-latin-ext-400-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-500-normal */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(./hanken-grotesk-latin-500-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-ext-500-normal */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(./hanken-grotesk-latin-ext-500-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-600-normal */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(./hanken-grotesk-latin-600-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-ext-600-normal */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(./hanken-grotesk-latin-ext-600-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-700-normal */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./hanken-grotesk-latin-700-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-ext-700-normal */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./hanken-grotesk-latin-ext-700-normal.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-400-italic */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./hanken-grotesk-latin-400-italic.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-ext-400-italic */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./hanken-grotesk-latin-ext-400-italic.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-500-italic */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src: url(./hanken-grotesk-latin-500-italic.woff2) format('woff2');
+}
+/* hanken-grotesk-latin-ext-500-italic */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src: url(./hanken-grotesk-latin-ext-500-italic.woff2) format('woff2');
+}
